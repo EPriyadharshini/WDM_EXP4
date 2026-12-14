@@ -76,13 +76,15 @@ for i in range(k):
 
 ```
 ### Output:
-![alt text](image.png)
-![alt text](image-1.png)
+<img width="583" height="503" alt="image" src="https://github.com/user-attachments/assets/bd50c607-799a-4625-8ef2-940f413d3a80" />
 
-![alt text](image-2.png)
-![alt text](image-3.png)
-![alt text](image-4.png)
+<img width="545" height="501" alt="image" src="https://github.com/user-attachments/assets/ee9f1dd4-2d94-4a36-950d-0836522a049f" />
 
+<img width="511" height="298" alt="image" src="https://github.com/user-attachments/assets/f90c5cb4-96ea-4c0f-86c9-9ff4a2ed7dc7" />
+
+<img width="504" height="275" alt="image" src="https://github.com/user-attachments/assets/c8c06555-c894-4bb3-87e8-a345447f327f" />
+
+<img width="508" height="238" alt="image" src="https://github.com/user-attachments/assets/99f15b09-af01-4cae-9eca-9248710d08e9" />
 
 ### Visualization:
 ```python
@@ -107,7 +109,7 @@ plt.grid(True)
 plt.show()
 ```
 ### Output:
-![alt text](image-5.png)
+
 
 ### Result:
 Thus the Cluster and Visitor Segmentation for Navigation patterns using Python was implemented successfully.
